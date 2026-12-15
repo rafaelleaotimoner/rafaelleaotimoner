@@ -1,16 +1,19 @@
-## Hi there 👋
 
-<!--
-**rafaelleaotimoner/rafaelleaotimoner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou Rafael Leão Timoner 👋
 
-Here are some ideas to get you started:
+### 🎓 Engenharia de Software | FIAP (2027)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou interessado em tecnologia e desenvolvimento de software, especialmente na criação de soluções criativas, eficientes e práticas.
+
+### 📚 Atualmente estudando
+- Python
+- Lógica de programação
+- Fundamentos de desenvolvimento de software
+
+### 🎯 Objetivos
+- Desenvolver minhas habilidades técnicas.
+- Construir projetos práticos.
+- Evoluir continuamente como desenvolvedor.
+
+### 🚀 Projetos
+Em breve, compartilharei meus projetos por aqui!
